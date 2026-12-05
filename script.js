@@ -15,28 +15,30 @@ document.querySelectorAll(".main-nav a").forEach((link) => {
 
 const modal = document.querySelector("#video-modal");
 
-function openModal() {
+function openModal(title = "مدارس وُد", text = "من بستان المدرسة إلى مشاريع المجتمع — نغطي أثر التعلم في حياة الطلاب والبيئة.") {
+  if (!modal) return;
   modal.classList.add("open");
   modal.setAttribute("aria-hidden", "false");
   document.body.style.overflow = "hidden";
+  modal.querySelector("h3").textContent = title;
+  modal.querySelector(".modal-placeholder p").textContent = text;
 }
 
 function closeModal() {
+  if (!modal) return;
   modal.classList.remove("open");
   modal.setAttribute("aria-hidden", "true");
   document.body.style.overflow = "";
 }
 
-document.querySelector("#story-button").addEventListener("click", openModal);
-document.querySelector("#tour-button").addEventListener("click", openModal);
-document.querySelector(".modal-close").addEventListener("click", closeModal);
-document.querySelector(".modal-backdrop").addEventListener("click", closeModal);
+document.querySelector(".modal-close")?.addEventListener("click", closeModal);
+document.querySelector(".modal-backdrop")?.addEventListener("click", closeModal);
 
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") closeModal();
 });
 
-document.querySelector("#visit-form").addEventListener("submit", (event) => {
+document.querySelector("#visit-form")?.addEventListener("submit", (event) => {
   event.preventDefault();
   const button = event.currentTarget.querySelector("button");
   button.innerHTML = "تم استلام طلبك ✓";
