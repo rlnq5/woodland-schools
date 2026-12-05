@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#174c3c" />
+    <title>مدارس وُد - تعليم ينمو بالبيئة</title>
+    <meta
+      name="description"
+      content="مدارس وُد البيئية — تعليم متجدد يزرع المعرفة ويحافظ على الكوكب."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="العودة إلى الأعلى">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48">
+            <path d="M24 40V20" />
+            <path d="M24 23C15 23 10 17 10 9c9 0 14 5 14 14Z" />
+            <path d="M24 29c9 0 14-6 14-14-9 0-14 5-14 14Z" />
+          </svg>
+        </span>
+        <span>
+          <strong>مدارس وُد</strong>
+          <small>تعليم ينمو بالبيئة</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <a class="active" href="#top">الرئيسية</a>
+        <a href="#about">عن المدارس</a>
+        <a href="#programs">برامجنا</a>
+        <a href="#campus">المدرسة الخضراء</a>
+        <a href="#contact">تواصل معنا</a>
+      </nav>
+
+      <a class="header-cta" href="#contact">سجل طفلك <span aria-hidden="true">←</span></a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> للجيل الذي يحمي المستقبل</p>
+          <h1 id="hero-title">تعليمٌ ينمو <em>بالبيئة</em></h1>
+          <p class="hero-text">
+            نعلم أبناءنا أن الطبيعة ليست درسًا في الكتاب فقط، بل عالمٌ نعيش فيه،
+            ونحميه، وننمو معه كل يوم.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#programs">اكتشف برامجنا <span>←</span></a>
+            <button class="play-button" type="button" id="story-button" aria-label="شاهد قصة مدارس وُد">
+              <span class="play-icon">▶</span>
+              <span>شاهد القصة</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="أطفال يتعلمون في حديقة المدرسة">
+          <div class="sun"></div>
+          <div class="leaf leaf-one"></div>
+          <div class="leaf leaf-two"></div>
+          <div class="photo-card">
+            <img
+              src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=900&q=85"
+              alt="طفل مبتسم يشارك في أنشطة تعليمية"
+            />
+          </div>
+          <div class="nature-card">
+            <span class="nature-card-icon">♧</span>
+            <div>
+              <strong>تعلم خارج الصف</strong>
+              <small>كل يوم هو مغامرة جديدة</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-leaf hero-leaf-left" aria-hidden="true"></div>
+      </section>
+
+      <section class="trust-strip" aria-label="مميزات المدرسة">
+        <article>
+          <span class="trust-icon">◉</span>
+          <div><strong>فصول صغيرة</strong><small>اهتمام أقرب لكل طفل</small></div>
+        </article>
+        <article>
+          <span class="trust-icon">⌁</span>
+          <div><strong>مناهج بيئية</strong><small>تعلم مرتبط بالحياة</small></div>
+        </article>
+        <article>
+          <span class="trust-icon">✦</span>
+          <div><strong>مبنى صديق للطبيعة</strong><small>طاقة وماء مستدامة</small></div>
+        </article>
+      </section>
+
+      <section class="about" id="about">
+        <div class="about-images">
+          <div class="image-main">
+            <img
+              src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=85"
+              alt="طلاب يتعلمون معًا في الصف"
+            />
+          </div>
+          <div class="image-small">
+            <img
+              src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=500&q=85"
+              alt="طفل يكتشف الطبيعة"
+            />
+          </div>
+          <span class="experience-badge"><strong>12</strong><small>عامًا من<br />التعليم الواعي</small></span>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow"><span></span> قصتنا</p>
+          <h2>نزرع الفضول، ونكبر المعنى</h2>
+          <p>
+            منذ تأسيس مدارس وُد، جعلنا الطفل شريكًا في اكتشاف العالم. نربط المعرفة
+            بالخبرة، وننمي مهارات التفكير والعمل الجماعي والمسؤولية تجاه المكان الذي نعيش فيه.
+          </p>
+          <ul class="check-list">
+            <li><span>✓</span> بيئة آمنة تشجع على السؤال والتجربة</li>
+            <li><span>✓</span> معلمون يلهمون ويستمعون ويهتمون</li>
+            <li><span>✓</span> أنشطة طبيعية وابداعية في كل يوم</li>
+          </ul>
+          <a class="text-link" href="#campus">تعرف على مدرستنا <span>←</span></a>
+        </div>
+      </section>
+
+      <section class="programs" id="programs">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span></span> رحلتنا التعليمية</p>
+            <h2>مرحلة تناسب طموح طفلك</h2>
+          </div>
+          <a class="text-link" href="#contact">عرض جميع البرامج <span>←</span></a>
+        </div>
+        <div class="program-grid">
+          <article class="program-card">
+            <div class="program-image">
+              <img src="https://images.unsplash.com/photo-1560785496-3c9d27877182?auto=format&fit=crop&w=700&q=85" alt="أطفال في مرحلة رياض الأطفال" />
+              <span>3—5 سنوات</span>
+            </div>
+            <div class="program-copy">
+              <p class="program-number">01</p>
+              <h3>رياض الأطفال</h3>
+              <p>عالم مليء باللعب والاكتشاف والحكايات التي تنمي الخيال والثقة.</p>
+              <a href="#contact" aria-label="التفاصيل حول رياض الأطفال">اكتشف المرحلة <span>←</span></a>
+            </div>
+          </article>
+          <article class="program-card">
+            <div class="program-image">
+              <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=85" alt="طلاب المرحلة الابتدائية" />
+              <span>6—11 سنة</span>
+            </div>
+            <div class="program-copy">
+              <p class="program-number">02</p>
+              <h3>المرحلة الابتدائية</h3>
+              <p>أساسيات قوية من خلال مشاريع حية تجمع العلوم والفن والطبيعة.</p>
+              <a href="#contact" aria-label="التفاصيل حول المرحلة الابتدائية">اكتشف المرحلة <span>←</span></a>
+            </div>
+          </article>
+          <article class="program-card">
+            <div class="program-image">
+              <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=700&q=85" alt="مدرسة وُد الخضراء" />
+              <span>مدرسة وُد</span>
+            </div>
+            <div class="program-copy">
+              <p class="program-number">03</p>
+              <h3>مدرستنا الخضراء</h3>
+              <p>مساحات مفتوحة وطبيعية وفرص تعليمية حيّة في أحضان البيئة.</p>
+              <a href="#campus" aria-label="التفاصيل حول مدرسة وُد الخضراء">تعرف علينا <span>←</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="campus" id="campus">
+        <div class="campus-copy">
+          <p class="eyebrow light"><span></span> مدرستنا الخضراء</p>
+          <h2>مكان يتنفس<br />مع الأطفال</h2>
+          <p>تصميم ذكي، ومسطحات خضراء، وحدائق مدرسية تتحول إلى مختبرات تعليمية مفتوحة.</p>
+          <div class="campus-stats">
+            <article><strong>85%</strong><span>مساحات مفتوحة</span></article>
+            <article><strong>60%</strong><span>وفر في الطاقة</span></article>
+          </div>
+        </div>
+        <div class="campus-image">
+          <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1000&q=85" alt="مدرسة خضراء وحديثة" />
+          <button type="button" class="tour-button" id="tour-button"><span>▶</span> جولة في مدرستنا</button>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div>
+          <p class="eyebrow"><span></span> نرحب بك معنا</p>
+          <h2>هل أنت مستعد لبدء الرحلة؟</h2>
+          <p>احجز زيارة للمدرسة واكتشف أين يبدأ حب التعلم في طفلك.</p>
+        </div>
+        <form class="visit-form" id="visit-form">
+          <label>
+            <span>اسم ولي الأمر</span>
+            <input type="text" name="name" placeholder="اكتب اسمك" required />
+          </label>
+          <label>
+            <span>رقم الهاتف</span>
+            <input type="tel" name="phone" placeholder="05xxxxxxxx" required />
+          </label>
+          <button type="submit" class="button button-primary">احجز زيارة <span>←</span></button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M24 40V20"/><path d="M24 23C15 23 10 17 10 9c9 0 14 5 14 14Z"/><path d="M24 29c9 0 14-6 14-14-9 0-14 5-14 14Z"/></svg>
+        </span>
+        <span><strong>مدارس وُد</strong><small>تعليم ينمو بالبيئة</small></span>
+      </a>
+      <p>نزرع المعرفة... ونحمي الأرض التي نعيش عليها.</p>
+      <a href="#top" class="back-top" aria-label="العودة إلى الأعلى">↑</a>
+    </footer>
+
+    <div class="modal" id="video-modal" aria-hidden="true">
+      <div class="modal-backdrop"></div>
+      <div class="modal-content" role="dialog" aria-modal="true" aria-label="فيديو تعريفي">
+        <button class="modal-close" type="button" aria-label="إغلاق">×</button>
+        <div class="modal-placeholder">
+          <span>▶</span>
+          <h3>مدارس وُد</h3>
+          <p>قريبًا: قصة مدرستنا وخبرات طلابنا.</p>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
